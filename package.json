@@ -1,0 +1,27 @@
+{
+  "name": "demo2",
+  "version": "1.0.0",
+  "description": "This is a simple demo project created to demonstrate **Jenkins CI/CD** with automated testing.",
+  "main": "test.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sameerbajya112006-art/demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sameerbajya112006-art/demo/issues"
+  },
+  "homepage": "https://github.com/sameerbajya112006-art/demo#readme",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "jest": {
+    "testPathIgnorePatterns": ["/node_modules/", "<rootDir>/test.js"]
+  }
+}
